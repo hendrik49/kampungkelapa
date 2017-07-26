@@ -34,7 +34,7 @@
                             @foreach($data as $master_datum)
                         <tr>
                         <td width="90%">{{$master_datum->name}}</td>
-                        <td width="10%">{{$master_datum->count}}</td>
+                        <td align="right" width="10%">{{$master_datum->count}}</td>
                         </tr>
                     @endforeach
                         </tbody>

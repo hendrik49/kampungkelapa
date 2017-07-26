@@ -34,7 +34,7 @@
                             @foreach($data as $master_datum)
                         <tr>
                         <td width="90%">{{$master_datum->kecamatan}}</td>
-                        <td width="10%">{{$master_datum->jumlah}}</td>
+                        <td align="right" width="10%">{{$master_datum->jumlah}}</td>
                         </tr>
                     @endforeach
                         </tbody>

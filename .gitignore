@@ -1,5 +1,4 @@
 vendor/*
-.env
 nbproject/
 
 /XlsxEncrypt/build/
@@ -8,3 +7,5 @@ nbproject/
 /XlsxEncrypt/poi-3.15/
 /XlsxEncrypt/build.xml
 /XlsxEncrypt/manifest.mf
+config.bat
+node_modules
